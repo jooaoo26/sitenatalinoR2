@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz natal.</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h2>🎄 Feliz Natal</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Quem Somos</a></li>
+                <li><a href="#cartinha">Cartinha</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="linha">
+        <div class="linha-content">
+            <h1>Feliz Natal e Próspero Ano Novo!</h1>
+            <p>Que esta seja uma época de alegria, paz e esperança para todos.</p>
+        </div>
+    </section>
+
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2>Quem Somos</h2>
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <p>Um estudante com o objetivo de conectar VOCÊ ao Papai Noel.</p>
+                    <p>Acredito que o Natal vai além dos presentes - é sobre compartilhar momentos especiais com aqueles que amamos.</p>
+                </div>
+                <div class="sobre-image">
+                    <div class="christmas-tree">🎄</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cartinha" class="cartinha">
+        <div class="container">
+            <h2>Cartinha para o Papai Noel</h2>
+            <div class="letter-container">
+                <form class="letter-form">
+                    <div class="form-group">
+                        <label for="nome">Seu Nome:</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="idade">Sua Idade:</label>
+                        <input type="number" id="idade" name="idade" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cidade">Sua Cidade:</label>
+                        <input type="text" id="cidade" name="cidade" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="comportamento">Como você se comportou este ano?</label>
+                        <select id="comportamento" name="comportamento" required>
+                            <option value="">Selecione...</option>
+                            <option value="muito-bom">Muito Bom 😇</option>
+                            <option value="bom">Bom 🙂</option>
+                            <option value="mais-ou-menos">Mais ou Menos 😐</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="pedido">Seu Pedido de Natal:</label>
+                        <textarea id="pedido" name="pedido" rows="5" placeholder="Conte ao Papai Noel o que você gostaria de receber..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Enviar Cartinha 🎅</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2>Contato</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3>📧 Email</h3>
+                    <p>papainoel@gmail.com</p>
+                </div>
+                <div class="contact-item">
+                    <h3>📞 Telefone</h3>
+                    <p>(45) 93505-2399</p>
+                </div>
+                <div class="contact-item">
+                    <h3>📍 Endereço</h3>
+                    <p>Rua do Natal, 123 - Lá longe</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Feliz Natal. Todos os direitos reservados.</p>
+            <p>Que a magia do Natal esteja sempre em seus corações! ✨</p>
+        </div>
+    </footer>
+</body>
+</html>
